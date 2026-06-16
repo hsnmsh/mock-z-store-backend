@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Razor">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+	<AddRazorSupportForMvc>true</AddRazorSupportForMvc>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+	<RazorCompileOnBuild>true</RazorCompileOnBuild>
+	<RazorCompileOnPublish>true</RazorCompileOnPublish>
+  </PropertyGroup>
+
+<ItemGroup>
+	<PackageReference Include="Razor.Templating.Core" />
+	<FrameworkReference Include="Microsoft.AspNetCore.App" />
+</ItemGroup>
+
+<ItemGroup>
+  <None Update="Assets\z-store-logo.png">
+    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+  </None>
+</ItemGroup>
+
+<ItemGroup>
+  <ProjectReference Include="..\..\..\BuildingBlocks\MockZStore.BuildingBlocks.Abstractions\MockZStore.BuildingBlocks.Abstractions.csproj" />
+</ItemGroup>
+
+</Project>

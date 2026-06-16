@@ -1,0 +1,37 @@
+﻿@using MockZStore.Modules.Identity.Templates.Models
+@model EmployeeSwitchStatusModel;
+@{
+    Layout = "_Layout";
+}
+
+@if (Model?.IsActive ?? false)
+{
+    <div style="background:#e9f8ef; border-left:6px solid #2ea44f; padding:18px; border-radius:6px;">
+        <h2 style="margin:0 0 8px; color:#1f7a3a;">Your account is now active</h2>
+        <p style="margin:0 0 12px; color:#333;">
+            Your MockZStore account has been activated. You can now sign in and access your dashboard and all available features.
+        </p>
+        <p style="margin:0 0 12px;">
+            <a href="@Model.PortalUrl/login" style="display:inline-block; background:#2ea44f; color:#fff; text-decoration:none; padding:10px 16px; border-radius:4px;">
+                Sign in to your account
+            </a>
+        </p>
+    </div>
+}
+else
+{
+    <div style="background:#fff5f5; border-left:6px solid #d64545; padding:18px; border-radius:6px;">
+        <h2 style="margin:0 0 8px; color:#b02a2a;">Your account has been deactivated</h2>
+        <p style="margin:0 0 12px; color:#333;">
+            Your MockZStore account is currently deactivated. This may prevent you from signing in or accessing certain features.
+        </p>
+        <p style="margin:0 0 12px;">
+            If you believe this is a mistake or you need help reactivating your account, please contact support.
+        </p>
+    </div>
+}
+
+<p>
+    Best regards,<br />
+    <strong>MockZStore The Team</strong>
+</p>

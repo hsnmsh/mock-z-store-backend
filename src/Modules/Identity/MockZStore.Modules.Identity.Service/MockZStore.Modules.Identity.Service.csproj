@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.IdentityModel.Tokens.Jwt" />
+	<PackageReference Include="Serilog.Sinks.Console" />
+	<PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\BuildingBlocks\MockZStore.BuildingBlocks.Infrastructure\MockZStore.BuildingBlocks.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\..\BuildingBlocks\MockZStore.BuildingBlocks.Notifications\MockZStore.BuildingBlocks.Notifications.csproj" />
+    <ProjectReference Include="..\MockZStore.Modules.Identity.Templates\MockZStore.Modules.Identity.Templates.csproj" />
+  </ItemGroup>
+
+</Project>

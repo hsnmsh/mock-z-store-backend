@@ -1,0 +1,32 @@
+<Solution>
+  <Folder Name="/sln/">
+    <File Path="Directory.Packages.props" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/MockZStore.Platform/MockZStore.Platform.AppHost/MockZStore.Platform.AppHost.csproj" Id="fa2d1de4-f963-47ab-951d-fd9166a62db4" />
+    <Project Path="src/MockZStore.Platform/MockZStore.Platform.ServiceDefaults/MockZStore.Platform.ServiceDefaults.csproj" />
+  </Folder>
+  <Folder Name="/src/Apps/">
+    <Project Path="src/Apps/MockZStore.StoreManagmentApi/MockZStore.StoreManagmentApi.csproj" Id="9b5ccf8b-bd51-4642-8d9d-220eea315c66" />
+  </Folder>
+  <Folder Name="/src/BuildingBlocks/">
+    <Project Path="src/BuildingBlocks/MockZStore.BuildingBlocks.Abstractions/MockZStore.BuildingBlocks.Abstractions.csproj" Id="1150e84a-a2ec-478b-a7b1-6e26cdfb27cd" />
+    <Project Path="src/BuildingBlocks/MockZStore.BuildingBlocks.Infrastructure/MockZStore.BuildingBlocks.Infrastructure.csproj" Id="640d53a9-115f-46ab-a89e-5799ccf778fb" />
+    <Project Path="src/BuildingBlocks/MockZStore.BuildingBlocks.Notifications/MockZStore.BuildingBlocks.Notifications.csproj" Id="c116fda8-d563-4f62-9fa6-5963fabf5f44" />
+  </Folder>
+  <Folder Name="/src/Modules/" />
+  <Folder Name="/src/Modules/Identity/">
+    <Project Path="src/Modules/Identity/MockZStore.Modules.Identity.Endpoints/MockZStore.Modules.Identity.Endpoints.csproj" Id="4983abc0-b1be-477c-b36e-d6925c259906" />
+    <Project Path="src/Modules/Identity/MockZStore.Modules.Identity.Infrastructure/MockZStore.Modules.Identity.Infrastructure.csproj" Id="9ee99b20-94d3-4462-9cb9-b53dfb828793" />
+    <Project Path="src/Modules/Identity/MockZStore.Modules.Identity.Service/MockZStore.Modules.Identity.Service.csproj" Id="3d19cf63-3e39-4eda-922c-1bf22999b03a" />
+    <Project Path="src/Modules/Identity/MockZStore.Modules.Identity.Templates/MockZStore.Modules.Identity.Templates.csproj" Id="8fb81dbb-9eaa-43f0-8960-d54980068c43" />
+  </Folder>
+  <Folder Name="/src/Modules/Inventory/">
+    <Project Path="src/Modules/Inventory/MockZStore.Modules.Inventory.Endpoints/MockZStore.Modules.Inventory.Endpoints.csproj" Id="b4a495d3-2332-4c9d-902b-1c5695ab0adf" />
+    <Project Path="src/Modules/Inventory/MockZStore.Modules.Inventory.Infrastructure/MockZStore.Modules.Inventory.Infrastructure.csproj" Id="734b1da3-4de4-4939-a4d7-1ceef96933a1" />
+    <Project Path="src/Modules/Inventory/MockZStore.Modules.Inventory.Service/MockZStore.Modules.Inventory.Service.csproj" Id="921b9bf0-e45c-4b35-8609-f463cff123c4" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MockZStore.UnitTests/MockZStore.UnitTests.csproj" Id="d9616180-71d2-42be-9472-27397be71e68" />
+  </Folder>
+</Solution>

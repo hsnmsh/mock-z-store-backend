@@ -1,0 +1,6 @@
+@MockZStore.StoreManagmentApi_HostAddress = http://localhost:5168
+
+GET {{MockZStore.StoreManagmentApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

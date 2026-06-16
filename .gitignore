@@ -1,0 +1,100 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build outputs
+[Bb]in/
+[Oo]bj/
+*/[Bb]in/
+*/[Oo]bj/
+**/bin/
+**/obj/
+
+# Rider
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+
+# NuGet
+packages/
+*.nupkg
+# Uncomment if you have a global packages folder
+# .nuget/packages/
+
+# Dotnet publish
+publish/
+*.Publish.xml
+*.azurePubxml
+
+# ASP.NET / IIS
+appsettings.*.json
+appsettings.Development.json
+secrets.json
+launchSettings.json
+
+# Entity Framework
+*.db
+*.mdf
+*.ldf
+Migrations/DesignTimeServicesSnapshot.cs
+
+# Test results
+TestResults/
+*.trx
+
+# Logs
+*.log
+logs/
+
+# User-specific files
+*.pidb
+*.svclog
+*.userprefs
+
+# Resharper
+_ReSharper*/
+*.DotSettings.user
+
+# JetBrains Rider caches
+.idea/
+*.sln.iml
+.idea_modules/
+
+# Docker
+docker-compose*.yml
+**/Dockerfile*
+**/*.dockerfile
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Certificates and keys
+*.pfx
+*.key
+*.crt
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Editor directories and files
+*~ 
+.project
+.classpath
+.settings/
+
+# Coverage results
+coverage*.xml
+coverage/
+*.lcov
+
+# Optional: local secrets or temp environment files (uncomment if used)
+# local.env
+# .env
