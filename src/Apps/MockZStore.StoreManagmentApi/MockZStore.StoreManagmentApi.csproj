@@ -20,6 +20,7 @@
 
 	<ItemGroup>
 	  <ProjectReference Include="..\..\MockZStore.Platform\MockZStore.Platform.ServiceDefaults\MockZStore.Platform.ServiceDefaults.csproj" />
+	  <ProjectReference Include="..\..\Modules\AIAssistant\MockZStore.Modules.AIAssistant.Endpoints\MockZStore.Modules.AIAssistant.Endpoints.csproj" />
 	  <ProjectReference Include="..\..\Modules\Identity\MockZStore.Modules.Identity.Endpoints\MockZStore.Modules.Identity.Endpoints.csproj" />
 	  <ProjectReference Include="..\..\Modules\Inventory\MockZStore.Modules.Inventory.Endpoints\MockZStore.Modules.Inventory.Endpoints.csproj" />
 	</ItemGroup>

@@ -15,6 +15,11 @@
     <Project Path="src/BuildingBlocks/MockZStore.BuildingBlocks.Notifications/MockZStore.BuildingBlocks.Notifications.csproj" Id="c116fda8-d563-4f62-9fa6-5963fabf5f44" />
   </Folder>
   <Folder Name="/src/Modules/" />
+  <Folder Name="/src/Modules/AIAssistant/">
+    <Project Path="src/Modules/AIAssistant/MockZStore.Modules.AIAssistant.Endpoints/MockZStore.Modules.AIAssistant.Endpoints.csproj" Id="945cd05c-a81f-4c3f-b90a-ceb89407aa66" />
+    <Project Path="src/Modules/AIAssistant/MockZStore.Modules.AIAssistant.Infrastructure/MockZStore.Modules.AIAssistant.Infrastructure.csproj" Id="8e995758-6889-46a3-ae69-90ccbebd958c" />
+    <Project Path="src/Modules/AIAssistant/MockZStore.Modules.AIAssistant.Service/MockZStore.Modules.AIAssistant.Service.csproj" Id="b1d194cb-8330-47a0-8cbf-f15c2244ef5c" />
+  </Folder>
   <Folder Name="/src/Modules/Identity/">
     <Project Path="src/Modules/Identity/MockZStore.Modules.Identity.Endpoints/MockZStore.Modules.Identity.Endpoints.csproj" Id="4983abc0-b1be-477c-b36e-d6925c259906" />
     <Project Path="src/Modules/Identity/MockZStore.Modules.Identity.Infrastructure/MockZStore.Modules.Identity.Infrastructure.csproj" Id="9ee99b20-94d3-4462-9cb9-b53dfb828793" />

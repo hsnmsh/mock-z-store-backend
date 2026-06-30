@@ -4,7 +4,7 @@ using MockZStore.Modules.Inventory.Service.Entities;
 
 namespace MockZStore.Modules.Inventory.Infrastructure.EntitiyConfigurations
 {
-    public class CategoryEntityConfiguration:BaseEntityTypeConfiguration<string, Service.Entities.Category>
+    public class CategoryEntityConfiguration : BaseEntityTypeConfiguration<string, Service.Entities.Category>
     {
         public override void Configure(EntityTypeBuilder<Category> builder)
         {
